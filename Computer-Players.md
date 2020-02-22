@@ -29,8 +29,8 @@ FOR each current Unit
   IF enemy/unoccupied City in movement range of the Unit AND the Unit can move into it
     move into City
   ELSE
-   attack the weakest enemy Unit in attack range
-   move a square towards nearest enemy/unoccupied City
+    move a square towards nearest enemy/unoccupied City
+  attack the weakest enemy Unit in attack range
 
 FOR each City
   spawn a random Unit that is affordable
