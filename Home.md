@@ -1,4 +1,5 @@
-# Conqueror-of-Empires wiki
+# Conqueror of Empires Wiki
+Welcome to the Conqueror of Empires Wiki. See below for a table of contents:
 
 ## [How to Play](https://github.com/Ben-Ryder/Conqueror-of-Empires/wiki/How-to-Play)
 - [Cities](https://github.com/Ben-Ryder/Conqueror-of-Empires/wiki/How-to-Play#cities)
