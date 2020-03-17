@@ -5,6 +5,10 @@ Welcome to the Conqueror of Empires Wiki. See below for a table of contents:
 - [Cities](https://github.com/Ben-Ryder/Conqueror-of-Empires/wiki/How-to-Play#cities)
 - [Units](https://github.com/Ben-Ryder/Conqueror-of-Empires/wiki/How-to-Play#units)
 
+## [Development Documentation](https://github.com/Ben-Ryder/Conqueror-of-Empires/wiki/Development-Documentation)
+- [Project Structure](https://github.com/Ben-Ryder/Conqueror-of-Empires/wiki/Development-Documentation#project-structure)
+- [Key Algorithms](https://github.com/Ben-Ryder/Conqueror-of-Empires/wiki/Development-Documentation#key-algorithms)
+
 ## [Future Changes](https://github.com/Ben-Ryder/Conqueror-of-Empires/wiki/Future-Changes)
 
 ## [Repository Style Guide](https://github.com/Ben-Ryder/Conqueror-of-Empires/wiki/Repository-Style-Guide)
